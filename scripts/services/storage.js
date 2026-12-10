@@ -2,7 +2,7 @@
  * Laser Lab: saved progress.
  *
  * Best rotation counts, the selected chamber, and the sound setting are kept in localStorage.
- * Every value is checked when it is loaded; anything missing, edited by hand, or from another
+ * Every value is checked when it is loaded. Anything missing, edited by hand, or from another
  * version starts a fresh game, and a browser that blocks storage can still play.
  */
 

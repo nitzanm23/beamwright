@@ -3,7 +3,7 @@
  *
  * Connects the player's actions to the game rules, the board view, sound, and saved progress:
  * choosing a chamber, rotating mirrors, firing, undo and restart, hints, the result card, and
- * the keyboard shortcuts. The rules live in scripts/game/; this file only wires them to the page.
+ * the keyboard shortcuts. The rules live in scripts/game/. This file only wires them to the page.
  */
 
 import { CHAPTERS, levels } from "./data/levels.js";

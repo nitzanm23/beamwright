@@ -3,7 +3,7 @@
  *
  * Twenty chambers in four chapters, written as text maps (the legend is in
  * scripts/game/level-map.js). Every chamber starts unsolved, and its targetMoves is the fewest
- * rotations that solve it; the tests check both, and that the best answer is unique where it
+ * rotations that solve it. The tests check both, and that the best answer is unique where it
  * matters.
  */
 

@@ -3,7 +3,7 @@
  *
  * Finds the fewest rotations that solve a chamber from any board, by trying every orientation of
  * the movable mirrors. No chamber has more than eight movable mirrors (256 boards), so this is
- * exact and fast; a test keeps every chamber at ten or fewer. The same search checks every level in the tests and powers the third hint.
+ * exact and fast. A test keeps every chamber at ten or fewer. The same search checks every level in the tests and powers the third hint.
  */
 
 import { traceBeams } from "./engine.js";

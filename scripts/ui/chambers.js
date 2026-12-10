@@ -2,7 +2,7 @@
  * Laser Lab: chamber list.
  *
  * The four chapters and their twenty chambers as tiles: the number, the best stars, or a lock.
- * Chambers open in order; a solved chamber can always be replayed.
+ * Chambers open in order. A solved chamber can always be replayed.
  */
 
 import { starsFor } from "../game/engine.js";

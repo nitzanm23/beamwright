@@ -38,7 +38,7 @@
 
 It has no framework and no build step. The rules live in a pure JavaScript engine with no DOM, and a small solver finds the best answer for any board. The tests use that solver to prove that every one of the twenty chambers can be solved in exactly its target number of moves, and the game uses it to point at the next mirror when you ask for the last hint.
 
-> **Scope:** A single-player puzzle that runs entirely in the browser. There are no accounts; your stars and the chamber you were on are saved on your own device.
+> **Scope:** A single-player puzzle that runs entirely in the browser. There are no accounts. Your stars and the chamber you were on are saved on your own device.
 
 ---
 
@@ -46,7 +46,7 @@ It has no framework and no build step. The rules live in a pure JavaScript engin
 
 1. The laser leaves the emitter in the direction it points. Mirrors turn the beam 90 degrees and walls stop it.
 2. Click or tap a **silver mirror** to rotate it between `/` and `\`. **Gold mirrors** are fixed.
-3. **Fire** the laser to test your path. A missed shot costs nothing; adjust and fire again.
+3. **Fire** the laser to test your path. A missed shot costs nothing. Adjust and fire again.
 4. **Beam splitters** let the light pass straight through and reflect a copy, so one laser can light two receivers. Every receiver must be lit at the same time.
 5. Solve with the target number of rotations for three stars, up to two more for two stars, or any number for one. Undo gives a rotation back.
 

@@ -4,7 +4,7 @@
  * Builds the board for a chamber, keeps every mirror's orientation and label in sync with the
  * game, and draws the beam: each path traces at the speed of the one before it, with a flash
  * where the light turns, splits, or stops, and each receiver lights the moment its beam arrives.
- * It never decides whether a chamber is solved; that is the engine's job.
+ * It never decides whether a chamber is solved. That is the engine's job.
  */
 
 import { cellName } from "../game/solver.js";

@@ -43,7 +43,13 @@ const MIRRORS = {
  * @property {number} size
  * @property {{ x: number, y: number, direction: "N" | "E" | "S" | "W" }} source
  * @property {{ x: number, y: number }[]} targets
- * @property {{ x: number, y: number, initial: "/" | "\\", fixed: boolean, splitter: boolean }[]} mirrors
+ * @property {{
+ *   x: number,
+ *   y: number,
+ *   initial: "/" | "\\",
+ *   fixed: boolean,
+ *   splitter: boolean,
+ * }[]} mirrors
  * @property {{ x: number, y: number }[]} walls
  */
 

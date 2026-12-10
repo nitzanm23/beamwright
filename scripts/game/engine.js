@@ -31,7 +31,12 @@ export function reflect(direction, mirror) {
  * @typedef {{ x: number, y: number }} Point
  * @typedef {"hit" | "blocked" | "escaped" | "loop"} PathEnd
  * @typedef {{ points: Point[], end: PathEnd }} BeamPath
- * @typedef {{ paths: BeamPath[], lit: number[], won: boolean, outcome: "hit" | "partial" | PathEnd }} Beam
+ * @typedef {{
+ *   paths: BeamPath[],
+ *   lit: number[],
+ *   won: boolean,
+ *   outcome: "hit" | "partial" | PathEnd,
+ * }} Beam
  */
 
 /**

@@ -13,7 +13,13 @@ import { icon, starRow } from "./icons.js";
 /**
  * Draws the chamber list.
  * @param {HTMLElement} container
- * @param {{ levels: import("../game/level-map.js").Level[], progress: import("../services/storage.js").Progress, current: number, locked: boolean, onSelect: (index: number) => void }} options
+ * @param {{
+ *   levels: import("../game/level-map.js").Level[],
+ *   progress: import("../services/storage.js").Progress,
+ *   current: number,
+ *   locked: boolean,
+ *   onSelect: (index: number) => void,
+ * }} options
  */
 export function renderChambers(
   container,

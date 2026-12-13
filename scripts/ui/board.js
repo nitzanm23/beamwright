@@ -1,5 +1,5 @@
 /**
- * Laser Lab: board view.
+ * BeamWright: board view.
  *
  * Builds the board for a chamber, keeps every mirror's orientation and label in sync with the
  * game, and draws the beam: each path traces at the speed of the one before it, with a flash

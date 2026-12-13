@@ -1,5 +1,5 @@
 /**
- * Laser Lab: game rules.
+ * BeamWright: game rules.
  *
  * Pure functions with no DOM and no storage, so every rule can be tested in Node. A beam travels
  * one cell at a time: mirrors turn it 90 degrees, beam splitters send one copy straight on and one

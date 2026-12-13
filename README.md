@@ -2,14 +2,14 @@
 
 <div align="center">
 
-  <img src="./assets/logos/mark.svg" alt="Laser Lab logo" width="140" />
+  <img src="./assets/logos/logo.svg" alt="BeamWright logo" width="420" />
 
-  <h1>🔦 Laser Lab</h1>
+  <h1>🔦 BeamWright</h1>
 
   <h3>A laser and mirror puzzle with beam splitters and twenty chambers, built with vanilla JavaScript.</h3>
 
   <p>
-    <a href="https://nitzanm23.github.io/laser-lab/">
+    <a href="https://nitzanm23.github.io/beamwright/">
       <img src="https://img.shields.io/badge/🎮_Play_Now-Live_Demo-4CAF50?style=for-the-badge" alt="Play the live demo" />
     </a>
   </p>
@@ -19,22 +19,22 @@
     <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white" alt="CSS3" />
     <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
     <img src="https://img.shields.io/badge/Tests-node%3Atest-339933?logo=nodedotjs&logoColor=white" alt="Tested with node:test" />
-    <a href="https://github.com/nitzanm23/laser-lab/actions/workflows/ci.yml">
-      <img src="https://github.com/nitzanm23/laser-lab/actions/workflows/ci.yml/badge.svg" alt="CI status" />
+    <a href="https://github.com/nitzanm23/beamwright/actions/workflows/ci.yml">
+      <img src="https://github.com/nitzanm23/beamwright/actions/workflows/ci.yml/badge.svg" alt="CI status" />
     </a>
   </p>
 
 </div>
 
 <p align="center">
-  <img src="./docs/demo.gif" alt="Laser Lab demo on desktop: a first shot that misses, three mirrors rotated, the beam splitting to light both receivers, and the next chamber opening" width="640" />
+  <img src="./docs/demo.gif" alt="BeamWright demo on desktop: a first shot that misses, three mirrors rotated, the beam splitting to light both receivers, and the next chamber opening" width="640" />
 </p>
 
 ---
 
 ## 🎯 Overview
 
-**Laser Lab** is a logic puzzle about light. Each chamber has a laser emitter, one or more receivers, walls, and mirrors. Rotate the mirrors, fire the laser, and light every receiver with as few rotations as you can.
+**BeamWright** is a logic puzzle about light. Each chamber has a laser emitter, one or more receivers, walls, and mirrors. Rotate the mirrors, fire the laser, and light every receiver with as few rotations as you can.
 
 It has no framework and no build step. The rules live in a pure JavaScript engine with no DOM, and a small solver finds the best answer for any board. The tests use that solver to prove that every one of the twenty chambers can be solved in exactly its target number of moves, and the game uses it to point at the next mirror when you ask for the last hint.
 
@@ -72,7 +72,7 @@ It has no framework and no build step. The rules live in a pure JavaScript engin
 - **Puzzles that are proven, not hoped:** An exact solver tries every orientation of the movable mirrors. The tests use it to check that every chamber starts unsolved, needs exactly its target number of rotations, and, for the splitter chambers, has only one best answer.
 - **Hints from the same solver:** The third hint finds the closest solved board to the player's current one and names the first mirror that differs (for example "D5").
 - **Beam timing from the paths:** The board view schedules each path from the moment its parent beam reaches the splitter, and lights each receiver when its own beam arrives. With reduced motion turned on, the whole beam appears at once.
-- **Saved data that is checked:** Progress is stored under a versioned key (`laser-lab:progress:v1`) and validated on load. Edited or corrupt data, such as a solved chamber after an unsolved one, starts fresh instead of breaking the game, and a blocked storage is reported on the page.
+- **Saved data that is checked:** Progress is stored under a versioned key (`beamwright:progress:v1`) and validated on load. Edited or corrupt data, such as a solved chamber after an unsolved one, starts fresh instead of breaking the game, and a blocked storage is reported on the page.
 - **Accessible by design:** Mirrors are real buttons labeled with their coordinate, type, and angle ("Mirror at D5, slash. Press to rotate"), the status line is a live region, and both dialogs are native `<dialog>` elements that return focus when they close. The browser's own `confirm` box is replaced by a styled dialog.
 
 ---
@@ -140,7 +140,7 @@ The browser side was checked in Chrome from 360px to 1440px, including keyboard 
 ## 📁 Project Structure
 
 ```text
-laser-lab/
+beamwright/
 ├── index.html
 ├── manifest.webmanifest  # home screen name, colors, and icons (install as an app)
 ├── sitemap.xml           # page list for search engines, linked from the root robots.txt
@@ -239,7 +239,7 @@ Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): the test 
 
 - **Fonts:** Sora and JetBrains Mono, both under the SIL Open Font License 1.1. License files are in `vendor/fonts/`.
 - **Icons:** [Lucide](https://lucide.dev), under the ISC License.
-- **Artwork and sound:** The logo is my own design, and the sound effects are synthesized in code.
+- **Artwork and sound:** The logo, the mark, and the icons are my own design, and the sound effects are synthesized in code.
 - **License:** My own code is released under the [MIT License](LICENSE). Third-party assets above keep their own terms.
 
 ---

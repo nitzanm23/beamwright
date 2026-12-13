@@ -1,5 +1,5 @@
 /**
- * Laser Lab: site tests.
+ * BeamWright: site tests.
  *
  * Static checks on the page and its files: every id the scripts look for exists, ARIA
  * references point at real elements, every icon, file, and stylesheet the page uses is present,
@@ -75,7 +75,7 @@ test("every local file the page links to exists", () => {
 
 test("the manifest is valid and its icons exist", () => {
   const manifest = JSON.parse(read("manifest.webmanifest"));
-  assert.equal(manifest.name, "Laser Lab");
+  assert.equal(manifest.name, "BeamWright");
   assert.equal(
     manifest.theme_color,
     html.match(/name="theme-color" content="([^"]+)"/)[1],
@@ -90,7 +90,7 @@ test("the manifest is valid and its icons exist", () => {
 
 test("the social preview points at the published site", () => {
   const canonical = html.match(/rel="canonical" href="([^"]+)"/)[1];
-  assert.equal(canonical, "https://nitzanm23.github.io/laser-lab/");
+  assert.equal(canonical, "https://nitzanm23.github.io/beamwright/");
   const image = html.match(/property="og:image"\s+content="([^"]+)"/)[1];
   assert.ok(image.startsWith(canonical));
   assert.ok(existsSync(new URL(image.slice(canonical.length), root)));

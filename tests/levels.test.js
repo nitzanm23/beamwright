@@ -1,5 +1,5 @@
 /**
- * Laser Lab: chamber tests.
+ * BeamWright: chamber tests.
  *
  * Every chamber is checked with the solver: it parses, starts unsolved, can be solved, and its
  * three-star target is exactly the fewest rotations. Map errors are reported clearly.

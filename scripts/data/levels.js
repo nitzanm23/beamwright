@@ -1,5 +1,5 @@
 /**
- * Laser Lab: chambers.
+ * BeamWright: chambers.
  *
  * Twenty chambers in four chapters, written as text maps (the legend is in
  * scripts/game/level-map.js). Every chamber starts unsolved, and its targetMoves is the fewest

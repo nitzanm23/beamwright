@@ -1,5 +1,5 @@
 /**
- * Laser Lab: solver and hint tests.
+ * BeamWright: solver and hint tests.
  *
  * Hints move from general to one legal step, always lead to a solution from any board, and the
  * briefing counts distractions.

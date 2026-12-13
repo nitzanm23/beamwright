@@ -1,5 +1,5 @@
 /**
- * Laser Lab: icons.
+ * BeamWright: icons.
  *
  * Creates an icon from the shared sprite (assets/icons/icons.svg) for elements built in
  * JavaScript, matching the <use> icons written in index.html.

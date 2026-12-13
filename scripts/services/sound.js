@@ -1,5 +1,5 @@
 /**
- * Laser Lab: sound effects.
+ * BeamWright: sound effects.
  *
  * Short tones made with the Web Audio API, so no audio files are loaded. The audio context is
  * created on the first sound after a click, never on page load, and blocked or missing audio

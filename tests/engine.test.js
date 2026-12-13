@@ -1,5 +1,5 @@
 /**
- * Laser Lab: engine tests.
+ * BeamWright: engine tests.
  *
  * Reflections, walls, board exits, loops, beam splitters and several receivers, fixed mirrors,
  * immutable updates, undo, win locking, and star boundaries.

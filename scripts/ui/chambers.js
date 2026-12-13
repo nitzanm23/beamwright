@@ -1,5 +1,5 @@
 /**
- * Laser Lab: chamber list.
+ * BeamWright: chamber list.
  *
  * The four chapters and their twenty chambers as tiles: the number, the best stars, or a lock.
  * Chambers open in order. A solved chamber can always be replayed.

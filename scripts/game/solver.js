@@ -1,5 +1,5 @@
 /**
- * Laser Lab: solver and hints.
+ * BeamWright: solver and hints.
  *
  * Finds the fewest rotations that solve a chamber from any board, by trying every orientation of
  * the movable mirrors. No chamber has more than eight movable mirrors (256 boards), so this is

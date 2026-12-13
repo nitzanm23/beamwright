@@ -1,5 +1,5 @@
 /**
- * Laser Lab: storage tests.
+ * BeamWright: storage tests.
  *
  * Saving and loading, the unlock order, best scores, total stars, edited or corrupt data, a
  * blocked storage, and the storage key convention.
@@ -109,5 +109,5 @@ test("total stars add up the best score of every solved chamber", () => {
 });
 
 test("the storage key follows the name:key:version convention", () => {
-  assert.match(STORAGE_KEY, /^laser-lab:[a-z]+:v1$/);
+  assert.match(STORAGE_KEY, /^beamwright:[a-z]+:v1$/);
 });

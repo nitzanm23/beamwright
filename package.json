@@ -1,5 +1,5 @@
 {
-  "name": "laser-lab",
+  "name": "beamwright",
   "private": true,
   "description": "A laser and mirror puzzle with beam splitters, twenty chambers, and a pure, tested game engine.",
   "license": "MIT",

@@ -1,5 +1,5 @@
 /**
- * Laser Lab: saved progress.
+ * BeamWright: saved progress.
  *
  * Best rotation counts, the selected chamber, and the sound setting are kept in localStorage.
  * Every value is checked when it is loaded. Anything missing, edited by hand, or from another
@@ -11,7 +11,7 @@
  * The site shares its origin (nitzanm23.github.io) with my other projects, so the key starts with
  * the project name and ends with a version (the name:key:version convention).
  */
-export const STORAGE_KEY = "laser-lab:progress:v1";
+export const STORAGE_KEY = "beamwright:progress:v1";
 
 // --- Progress ---
 /**

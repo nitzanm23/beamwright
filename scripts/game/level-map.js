@@ -1,5 +1,5 @@
 /**
- * Laser Lab: level maps.
+ * BeamWright: level maps.
  *
  * Chambers are written as small text maps, one string per row, so a level can be read and edited
  * at a glance. This module turns a map into the level object the engine uses, and rejects maps

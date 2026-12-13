@@ -1,5 +1,5 @@
 /**
- * Laser Lab: dialogs.
+ * BeamWright: dialogs.
  *
  * Opens the How to play guide and asks for confirmation in a styled native <dialog>, in place
  * of the browser's own confirm box. Focus returns to where it was when a dialog closes.

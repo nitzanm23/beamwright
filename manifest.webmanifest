@@ -1,6 +1,6 @@
 {
-  "name": "Laser Lab",
-  "short_name": "Laser Lab",
+  "name": "BeamWright",
+  "short_name": "BeamWright",
   "description": "A laser and mirror puzzle: rotate mirrors and beam splitters to light every receiver across twenty chambers.",
   "start_url": "./",
   "scope": "./",

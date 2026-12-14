@@ -133,7 +133,7 @@ The browser side was checked in Chrome from 360px to 1440px, including keyboard 
 - **Node.js 22 `node:test`:** unit and site tests, no dependencies
 - **Sora & JetBrains Mono:** self-hosted fonts in `vendor/fonts/`
 - **Lucide:** 13 icons in one SVG sprite (`assets/icons/icons.svg`)
-- **GitHub Actions:** tests, HTML validation, Lighthouse CI, and GitHub Pages deployment
+- **GitHub Actions:** Prettier check, tests, HTML validation, Lighthouse CI, and GitHub Pages deployment
 
 ---
 
@@ -202,7 +202,7 @@ npm test
 
 ### CI & deployment
 
-Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): the test suite, `html-validate`, and Lighthouse CI, which fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass are deployed to GitHub Pages, publishing only the files the browser needs (no tests or docs). Dependabot opens one grouped update a month for the workflow's actions.
+Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): a Prettier check, the test suite, `html-validate`, and Lighthouse CI, which fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass are deployed to GitHub Pages, publishing only the files the browser needs (no tests or docs). Dependabot opens one grouped update a month for the workflow's actions.
 
 ---
 

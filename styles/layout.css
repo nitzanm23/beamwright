@@ -18,26 +18,13 @@
 
 .brand {
   display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  color: var(--text);
-  text-decoration: none;
+  border-radius: 10px;
 }
 
 .brand img {
-  border-radius: 10px;
-  box-shadow: 0 6px 18px rgb(255 122 92 / 25%);
-}
-
-.brand__name {
-  font-size: 1.125rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
-.brand__name span {
-  font-weight: 300;
+  display: block;
+  width: auto;
+  height: 36px;
 }
 
 .masthead__stars {
@@ -272,8 +259,8 @@
     padding: 14px 0;
   }
 
-  .brand__name {
-    font-size: 1rem;
+  .brand img {
+    height: 32px;
   }
 
   /* Icon only, but the labels stay for screen readers */

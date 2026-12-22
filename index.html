@@ -81,12 +81,21 @@
     <!-- ========== HEADER ========== -->
     <header class="masthead">
       <a class="brand" href="./">
-        <img
-          src="./assets/logos/logo.svg"
-          width="174"
-          height="36"
-          alt="BeamWright"
-        />
+        <!-- The full logo, or only the mark where the stars and buttons need its room -->
+        <picture>
+          <source
+            media="(max-width: 370px)"
+            srcset="./assets/logos/mark.svg"
+            width="36"
+            height="36"
+          />
+          <img
+            src="./assets/logos/logo.svg"
+            width="174"
+            height="36"
+            alt="BeamWright"
+          />
+        </picture>
       </a>
       <p class="masthead__stars" aria-live="polite">
         <svg aria-hidden="true">

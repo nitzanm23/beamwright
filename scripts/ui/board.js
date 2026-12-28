@@ -224,7 +224,7 @@ export function showBeam(view, beam, { animate }) {
       addSpark(view, path.points.at(-1), animate ? delay + duration : 0, true);
   });
 
-  // Each receiver lights when its own beam arrives
+  // Each receiver lights when its own beam arrives.
   beam.paths.forEach((path, index) => {
     if (path.end !== "hit") return;
     const last = path.points.at(-1);

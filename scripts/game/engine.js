@@ -78,7 +78,7 @@ function run(level, orientations, beam, queue, visited, lit) {
     x += dx;
     y += dy;
     if (x < 0 || y < 0 || x >= level.size || y >= level.size) {
-      // The line stops at the board edge rather than outside it
+      // The line stops at the board edge rather than outside it.
       beam.points.push({
         x: Math.max(-0.5, Math.min(level.size - 0.5, x)),
         y: Math.max(-0.5, Math.min(level.size - 0.5, y)),

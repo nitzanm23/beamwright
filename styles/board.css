@@ -337,7 +337,7 @@
   background: var(--splitter);
 }
 
-/* The mirror the third hint points to */
+/* The mirror the third hint points to. */
 .mirror.is-hinted::before {
   content: "";
   position: absolute;
@@ -394,7 +394,7 @@
   }
 }
 
-/* A flash where the beam turns, splits, or stops */
+/* A flash where the beam turns, splits, or stops. */
 .spark {
   fill: var(--laser-core);
   opacity: 0;
@@ -424,7 +424,7 @@
   }
 }
 
-/* The whole board breathes once when the chamber is solved */
+/* The whole board breathes once when the chamber is solved. */
 .board.is-solved {
   animation: board-solved 0.9s ease-out;
 }
@@ -525,7 +525,7 @@
   }
 }
 
-/* The result takes the legend's place */
+/* The result takes the legend's place. */
 .instrument:has(.result:not([hidden])) .instrument__legend {
   display: none;
 }

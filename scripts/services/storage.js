@@ -73,7 +73,7 @@ export function loadProgress(count, storage = globalThis.localStorage) {
     Number.isInteger(data.current) &&
     data.current >= 0 &&
     data.current < count &&
-    // Chambers unlock in order, so a solved chamber after an unsolved one means edited data
+    // Chambers unlock in order, so a solved chamber after an unsolved one means edited data.
     data.best.every(
       (score, index, all) =>
         score === null || index === 0 || all[index - 1] !== null,

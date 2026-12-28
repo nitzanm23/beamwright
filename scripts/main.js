@@ -309,7 +309,7 @@ function showResult(previousBest) {
     "success",
   );
   elements.result.hidden = false;
-  // On a short screen the card sits below the fold, so bring it into view
+  // On a short screen the card sits below the fold, so bring it into view.
   elements.result.scrollIntoView({
     block: "nearest",
     behavior: reducedMotion.matches ? "auto" : "smooth",

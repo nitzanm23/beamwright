@@ -200,7 +200,7 @@
   text-align: center;
 }
 
-/* The logo above the credit lines, a little quieter than the masthead's */
+/* The logo above the credit lines, a little quieter than the masthead's. */
 .footer__logo {
   display: block;
   width: auto;
@@ -236,7 +236,7 @@
     grid-column: 1 / -1;
   }
 
-  /* Reserves the strip's height so the board does not jump when the list is drawn */
+  /* Reserves the strip's height so the board does not jump when the list is drawn. */
   .chambers__list {
     display: flex;
     min-height: 80px;
@@ -273,7 +273,7 @@
     height: 32px;
   }
 
-  /* Icon only, but the labels stay for screen readers */
+  /* Icon only, but the labels stay for screen readers. */
   .masthead .chip span {
     position: absolute;
     width: 1px;

@@ -53,13 +53,13 @@ test("a shot ends at a wall, at the board edge, or in the receiver", () => {
 });
 
 test("a beam that repeats its position and direction ends as a loop", () => {
-  // Right, up, left, down, and back through the emitter's cell, forever
+  // Right, up, left, down, and back through the emitter's cell, forever.
   const level = chamber("/.\\.", "....", "\\>/.", "...O");
   assert.equal(traceBeams(level, startOf(level)).outcome, "loop");
 });
 
 test("a beam may cross its own path without looping", () => {
-  // Down, right, up through the first leg, then right into the receiver
+  // Down, right, up through the first leg, then right into the receiver.
   const level = chamber(
     ".\\...O",
     "......",

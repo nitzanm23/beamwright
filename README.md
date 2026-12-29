@@ -175,7 +175,7 @@ beamwright/
 ├── tests/                # node:test suites
 ├── vendor/               # self-hosted fonts and their licenses
 ├── docs/                 # README screenshots, demo GIF, signatures
-└── .github/              # CI workflow, Dependabot, html-validate and Lighthouse settings
+└── .github/              # CI workflow, Dependabot, html-validate, and Lighthouse settings
 ```
 
 ---
